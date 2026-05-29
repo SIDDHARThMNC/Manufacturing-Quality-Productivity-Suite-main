@@ -1,0 +1,28 @@
+"""Discount Policy Documentation
+
+Manufacturing Discount Policy v2.0
+
+1. Volume Discounts
+   - Orders 100-499 units: 5% discount
+   - Orders 500-999 units: 10% discount
+   - Orders 1000+ units: 15% discount
+
+2. Seasonal Discounts
+   - Q1 Promotion: 8% off (Jan-Mar)
+   - Summer Clearance: 12% off (Jul-Aug)
+   - Year-end Sale: 10% off (Nov-Dec)
+
+3. Bulk Material Discounts
+   - Raw materials: 7% when ordered in full pallets
+   - Components: 5% on orders > $50,000
+
+4. Loyalty Program
+   - Bronze (annual purchase < $100k): 2% discount
+   - Silver (annual purchase $100k-$500k): 5% discount
+   - Gold (annual purchase > $500k): 8% discount
+
+5. Payment Terms Discounts
+   - 2/10 Net 30: 2% discount if paid within 10 days
+   - Prepayment: 3% discount
+
+Application: Discounts are automatically applied at checkout. Multiple discounts cannot be combined except loyalty + payment terms.

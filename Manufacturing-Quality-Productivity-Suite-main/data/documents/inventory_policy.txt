@@ -1,0 +1,35 @@
+"""Inventory Management Policy
+
+Manufacturing Inventory Policy v3.1
+
+1. Stock Levels
+   - Minimum Stock Level (MSL): 2 weeks of production
+   - Reorder Point: When inventory drops below 20% of safety stock
+   - Maximum Stock Level: 3 months of forecasted demand
+   - Safety Stock: 15% buffer above minimum
+
+2. Reorder Quantities
+   - Economic Order Quantity (EOQ) calculated quarterly
+   - Standard order: Full container load (FCL)
+   - Emergency orders: +20% surcharge
+
+3. Inventory Categorization
+   - Class A (80% of value): Weekly counts, automated tracking
+   - Class B (15% of value): Bi-weekly counts, monthly reviews
+   - Class C (5% of value): Quarterly counts, basic tracking
+
+4. Expiration Management
+   - Perishables: FIFO rotation mandatory
+   - Shelf life tracking: 12 months prior to expiration
+   - Obsolescence review: Quarterly for slow-moving items
+
+5. Audit & Reconciliation
+   - Physical counts: Monthly for A items, quarterly for others
+   - Cycle counting: Continuous with 100% annual coverage
+   - Variance tolerance: ±2% for automated tracking systems
+
+6. Warehouse Operations
+   - 24/7 climate control for sensitive materials
+   - First-in-First-out (FIFO) storage system
+   - Location-based picking to reduce errors
+   - Barcode scanning on all movements

@@ -1,0 +1,38 @@
+"""Product Manufacturing Policy
+
+Manufacturing Product Policy v2.5
+
+1. Quality Standards
+   - ISO 9001:2015 compliance required
+   - Six Sigma methodology for process optimization
+   - Statistical Process Control (SPC) on all critical parameters
+   - Defect rate target: < 1% across all product lines
+
+2. Product Specifications
+   - All products must meet or exceed documented specifications
+   - Testing required before shipment for critical properties
+   - Traceability: Batch numbers and dates mandatory
+   - Documentation: Material certs, test reports retained 7 years
+
+3. Production Cycles
+   - Standard lead time: 2 weeks from order
+   - Expedited: 1 week (+15% cost)
+   - Custom specifications: 4-6 weeks
+
+4. Quality Checks
+   - Incoming inspection: 100% for critical components
+   - In-process testing: Sampling per AQL 1.5%
+   - Final inspection: 100% for high-risk products
+   - Field returns: Analyzed within 48 hours
+
+5. Product Safety & Compliance
+   - OSHA compliance verification
+   - RoHS, REACH compliance checks
+   - Product liability insurance documentation
+   - Recall procedures documented and tested annually
+
+6. Continuous Improvement
+   - Monthly quality review meetings
+   - Kaizen process improvement initiatives
+   - Root cause analysis (RCA) for all defects > 0.5%
+   - Machine maintenance schedule: Preventive at 80% MTBF

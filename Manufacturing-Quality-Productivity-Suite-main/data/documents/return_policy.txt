@@ -1,0 +1,39 @@
+"""Return and RMA Policy
+
+Manufacturing Return & RMA Policy v2.0
+
+1. Return Window
+   - Standard returns: 30 days from receipt
+   - Defective products: 90 days from purchase
+   - Warranty coverage: 12 months from delivery date
+
+2. Return Process
+   - Step 1: Contact customer service with purchase proof
+   - Step 2: RMA number issued (valid 30 days)
+   - Step 3: Ship to designated warehouse with RMA number
+   - Step 4: Inspection completed within 5 business days
+   - Step 5: Refund or replacement processed
+
+3. Return Conditions
+   - Products must be in original packaging
+   - For defects: Damaged items accepted as-is
+   - For customer returns: Restocking fee 15%
+   - Shipping cost: Buyer pays unless manufacturer error
+
+4. Inspection Criteria
+   - Physical inspection for defects documented
+   - Performance testing for failed units
+   - Root cause analysis (RCA) completed
+   - Photos and notes attached to return record
+
+5. Resolution Options
+   - Full refund (less restocking fee if applicable)
+   - Replacement unit with expedited shipping
+   - Store credit (110% of return value)
+   - Partial credit for discontinued items
+
+6. Statistics & Trending
+   - All returns logged in database with tracking
+   - Monthly return rate analysis
+   - Target: < 2% defect return rate
+   - Trends reviewed with engineering quarterly
